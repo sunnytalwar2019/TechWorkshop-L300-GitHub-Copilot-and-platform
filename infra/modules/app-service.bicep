@@ -43,7 +43,6 @@ resource appService 'Microsoft.Web/sites@2023-01-01' = {
     siteConfig: {
       linuxFxVersion: 'DOCKER|mcr.microsoft.com/appsvc/staticsite:latest'
       acrUseManagedIdentityCreds: true
-      acrUserManagedIdentityID: managedIdentityId
       alwaysOn: true
       ftpsState: 'Disabled'
       minTlsVersion: '1.2'
